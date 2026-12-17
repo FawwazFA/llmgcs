@@ -1,0 +1,68 @@
+{
+  "status": "SUBMISSION_READY_LLM_REPLAY_DATASET",
+  "data_provenance": "LLM_REPLAY_FROM_LIVE_SITL_TELEMETRY",
+  "dataset": "results_final_240_5menit_llm_valid/consolidated",
+  "replay": "results_final_240_5menit_llm_valid/consolidated/llm_replay_gemini_25_flash_lite",
+  "planned_sessions": 240,
+  "completed_sessions": 240,
+  "llm_session_coverage": 1.0,
+  "llm_complete_sessions": 240,
+  "llm_missing_sessions": [],
+  "llm_incomplete_sessions": [],
+  "llm_records": 1200,
+  "llm_parsed_success_records": 1200,
+  "llm_request_success_rate": 1.0,
+  "llm_status_accuracy": 0.9608333333333333,
+  "llm_status_metrics": {
+    "GOOD": {
+      "tp": 568,
+      "fp": 47,
+      "fn": 0,
+      "precision": 0.9235772357723577,
+      "recall": 1.0,
+      "f1": 0.9602704987320372
+    },
+    "WARNING": {
+      "tp": 314,
+      "fp": 0,
+      "fn": 47,
+      "precision": 1.0,
+      "recall": 0.8698060941828255,
+      "f1": 0.9303703703703703
+    },
+    "CRITICAL": {
+      "tp": 271,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "provider_counts": {
+    "openrouter": 1200
+  },
+  "model_counts": {
+    "google/gemini-2.5-flash-lite": 1200
+  },
+  "latency_median_ms": 0.0,
+  "cloud_summary": {
+    "requests": 1200,
+    "api_success_rate": 1.0,
+    "parse_success_rate": 1.0,
+    "cache_hit_rate": 0.9866666666666667,
+    "latency_median_ms": 0.0,
+    "latency_mean_ms": 14.620595,
+    "latency_p95_ms": 0.0,
+    "latency_p99_ms": 904.3724299999998,
+    "input_tokens": 1123143,
+    "output_tokens": 62431,
+    "estimated_cost_usd": 0.13728669999999998
+  },
+  "submission_ready": true,
+  "notes": [
+    "Gate ini memvalidasi replay LLM cloud dari telemetri live SITL.",
+    "Gate ini tidak mengubah quality_gate.json live Pigeon dan tidak boleh disebut rekaman live Pigeon.",
+    "Ground truth hanya dipakai untuk evaluasi, bukan dimasukkan ke prompt replay."
+  ]
+}

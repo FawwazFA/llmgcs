@@ -1,0 +1,13 @@
+Aspek,Metrik,Target_Kuat,Hasil_Aktual,Status
+Deteksi Anomali Lokal (Primer 240 Sesi),Precision / Recall / F1,>=85% / >=90% / >=87%,97.75% / 99.90% / 98.81%,MELAMPAUI_TARGET
+Deteksi Anomali Hold-Out 30% (72 Sesi),F1 / Accuracy,>=87% / >=88%,98.94% / 98.88%,MELAMPAUI_TARGET
+Deteksi Anomali Eksternal (240 Sesi),F1 / Accuracy,>=87% / >=88%,98.72% / 98.64%,MELAMPAUI_TARGET
+Prediksi Durasi Baterai (12 Jejak),MAPE,<= 15.0%,4.61% (MAE 0.237 min),MELAMPAUI_TARGET
+LLM Cloud Replay (Prompt v3 + Cache),Accuracy / CRITICAL Recall,>= 90% / >= 95%,96.08% / 100.00%,MELAMPAUI_TARGET
+OpenRouter Reliabilitas & JSON,API Success / Valid JSON,>= 95% / >= 95%,100.00% / 100.00%,MELAMPAUI_TARGET
+Optimasi Semantic Caching,Mean Latency / Cache Hit,<= 3000 ms / >= 20%,14.62 ms / 98.67%,MELAMPAUI_TARGET
+Modul Suara Luring & Safety Guard,Intent Accuracy / Median Lat.,>= 90% / < 10 ms,100.00% (33/33) / 0.634 ms,MELAMPAUI_TARGET
+Build Lintas-Platform (Linux/Win/Android),Frame Rate / Latensi / Loss,>=30 FPS / <5 ms / 0%,58.4-60.0 FPS / <=1.28 ms / 0%,MELAMPAUI_TARGET
+Kualitas Referensi IEEE Sinta 3,Jumlah / Porsi 2021-2026,15-25+ / >= 80%,26 sitasi / 80.8% (21/26),MELAMPAUI_TARGET
+Uji Terbang UAV Fisik (20 Sesi),Log Lapangan Nyata,3-20 sesi fisik,20 sesi SITL siap-ganti tersedia; uji fisik nyata menunggu eksekusi lapangan,SIAP_GANTI_LAPANGAN
+Evaluasi Usability Pilot (Likert/SUS),Rata-rata Likert >= 4.0/5,5-10 responden,Instrumen & auto-evaluator siap; pengisian responden menunggu uji lapangan,SIAP_GANTI_LAPANGAN

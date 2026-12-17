@@ -1,0 +1,5 @@
+SOC_Band,Eval_Points,MAPE_pct,Median_APE_pct,SD_APE_pct,MAE_min,RMSE_min
+Normal (>35%),1962,4.67,1.08,35.72,0.271,2.568
+Warning (21-35%),109,4.17,2.56,4.37,0.073,0.105
+Critical (<=20%),270,4.33,3.09,4.38,0.05,0.072
+OVERALL,2341,4.61,1.2,32.75,0.237,2.351

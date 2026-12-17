@@ -1,0 +1,6 @@
+Dataset,Sessions,Samples,Method,TP,FP,FN,TN,Precision,Recall,F1_Score,Accuracy,Specificity
+External_Independent_240_Sessions,240,125796,Rule-Based,65983,59229,0,584,52.7,100.0,69.02,52.92,0.98
+External_Independent_240_Sessions,240,125796,Rule-Calibrated,65912,1644,71,58169,97.57,99.89,98.72,98.64,97.25
+External_Independent_240_Sessions,240,125796,Rolling Z-Score,6512,3758,59471,56055,63.41,9.87,17.08,49.74,93.72
+External_Independent_240_Sessions,240,125796,Hybrid OR,65983,59247,0,566,52.69,100.0,69.02,52.9,0.95
+External_Independent_240_Sessions,240,125796,Hybrid Voting,65578,1632,405,58181,97.57,99.39,98.47,98.38,97.27

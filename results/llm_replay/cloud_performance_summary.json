@@ -1,0 +1,13 @@
+{
+  "requests": 1200,
+  "api_success_rate": 1.0,
+  "parse_success_rate": 1.0,
+  "cache_hit_rate": 0.9866666666666667,
+  "latency_median_ms": 0.0,
+  "latency_mean_ms": 14.620595,
+  "latency_p95_ms": 0.0,
+  "latency_p99_ms": 904.3724299999998,
+  "input_tokens": 1123143,
+  "output_tokens": 62431,
+  "estimated_cost_usd": 0.13728669999999998
+}

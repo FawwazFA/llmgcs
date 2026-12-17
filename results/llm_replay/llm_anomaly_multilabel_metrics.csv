@@ -1,0 +1,8 @@
+label,tp,fp,fn,precision,recall,f1
+battery_warning,44,0,47,1.0,0.4835164835164835,0.6518518518518518
+battery_critical,181,0,0,1.0,1.0,1.0
+gps_degraded,90,0,0,1.0,1.0,1.0
+gps_lost,180,0,0,1.0,1.0,1.0
+rapid_descent,90,0,0,1.0,1.0,1.0
+link_degraded,90,0,0,1.0,1.0,1.0
+EXACT_MATCH_RATIO,,,,,,0.9608333333333333

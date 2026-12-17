@@ -1,0 +1,21 @@
+﻿,field,definition
+sessions.csv,session_id,Unique experimental session identifier
+sessions.csv,experiment_order,Randomized session order across the full experiment
+sessions.csv,block_id,Randomized block number (1-30)
+sessions.csv,block_order,Order within each randomized block (1-8)
+sessions.csv,scenario_id,Experimental condition identifier (S0-S7)
+sessions.csv,scenario_name,Human-readable experimental condition
+sessions.csv,repetition,Condition repetition number
+sessions.csv,data_provenance,Recorded-data origin; ArduPilot SITL with telemetry-layer fault injection
+sessions.csv,ground_truth_anomalies,Semicolon-separated anomaly labels defined by the protocol
+sessions.csv,injection_parameters,Deterministic fault-injection settings encoded as JSON text
+sessions.csv,*_utc,"Event timestamp in UTC, ISO 8601 format"
+sessions.csv,telemetry_rows,Number of recorded telemetry samples in the session
+events.csv,event,"Protocol event: session start, injection start/end, or session end"
+telemetry.csv,elapsed_s,Seconds elapsed from session start
+telemetry.csv,phase,"Protocol phase: warmup, injection, or recovery"
+telemetry.csv,source_*,Value received from the unmodified SITL stream
+telemetry.csv,observed_*,Value presented to the ground station after the experimental transformation
+telemetry.csv,packet_loss_pct,Cumulative percentage of packets dropped by the experimental proxy
+telemetry.csv,last_message_type,Most recent MAVLink message type at sampling time
+source_checksums.csv,sha256,SHA-256 digest of the unchanged source file

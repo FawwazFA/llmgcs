@@ -1,0 +1,17 @@
+method,rule,normal_alarm_count,normal_alarm_pct
+Rule-Based,Battery percent,59547,0.9964190692926825
+Rule-Based,Battery voltage,14,0.0002342664948712371
+Rule-Based,GPS satellites,33,0.0005521995950536302
+Rule-Based,GPS fix type,47,0.0007864660899248673
+Rule-Based,EPH,33,0.0005521995950536302
+Rule-Based,Vertical speed,9,0.000150599889560081
+Rule-Based,Link quality,7,0.00011713324743561855
+Rule-Based,Packet loss,3166,0.05297769448302404
+Rule-Calibrated,Battery percent,235,0.003932330449624337
+Rule-Calibrated,Battery voltage,14,0.0002342664948712371
+Rule-Calibrated,GPS satellites,33,0.0005521995950536302
+Rule-Calibrated,GPS fix type,47,0.0007864660899248673
+Rule-Calibrated,EPH,33,0.0005521995950536302
+Rule-Calibrated,Vertical speed,9,0.000150599889560081
+Rule-Calibrated,Link quality,7,0.00011713324743561855
+Rule-Calibrated,Packet loss,1232,0.020615451548668864

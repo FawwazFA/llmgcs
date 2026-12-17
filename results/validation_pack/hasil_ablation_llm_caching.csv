@@ -1,0 +1,5 @@
+Config_ID,Description,Requests,API_Success_pct,Valid_JSON_pct,Cache_Hit_pct,Latency_Mean_ms,Latency_Median_ms,Latency_P95_ms,Latency_P99_ms,Cache_Miss_Median_ms,Accuracy_pct,Macro_F1_pct,GOOD_F1_pct,WARNING_F1_pct,CRITICAL_F1_pct,CRITICAL_Recall_pct,Input_Tokens,Output_Tokens,Estimated_Cost_USD
+v1_Early_Uncalibrated_Cached,Prompt v1 + Cache,1200,100.0,97.08,85.42,163.22,0.0,1081.71,1658.95,1010.9,21.63,19.46,0.7,29.78,27.91,66.42,344371,83789,0.068
+v2_Raw_Telemetry_NoCache,Prompt v2 Raw (No Cache),1200,100.0,100.0,0.0,1229.35,976.65,2530.4,3702.27,976.65,54.08,35.55,75.37,31.28,0.0,0.0,446474,67596,0.0717
+v3_Threshold_Window_NoCache_Canary,Prompt v3 Threshold + 10s Window (No Cache),40,100.0,100.0,0.0,1223.62,912.61,3499.65,4041.94,912.61,97.5,97.7,97.44,95.65,100.0,100.0,36955,2090,0.0045
+v3_Threshold_Window_Cached,Prompt v3 Threshold + 10s Window + SHA-256 Cache,1200,100.0,100.0,98.67,14.62,0.0,0.0,904.37,969.34,96.08,96.35,96.03,93.04,100.0,100.0,1123143,62431,0.1373
