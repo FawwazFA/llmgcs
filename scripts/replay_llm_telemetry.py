@@ -494,7 +494,7 @@ def call_llm(args: argparse.Namespace, prompt: str) -> dict[str, Any]:
         headers={
             "Authorization": f"Bearer {args.api_key}",
             "Content-Type": "application/json",
-            "HTTP-Referer": "https://local.pigeon-research",
+            "HTTP-Referer": "https://local.eagle-gcs-research",
             "X-Title": "PIA SITL LLM Replay",
         },
         method="POST",

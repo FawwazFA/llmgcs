@@ -312,7 +312,7 @@ public abstract class OpenAICompatibleLLMService : ILLMService
             return _defaultModel;
         }
 
-        // Pigeon defaults are OpenRouter model IDs. When a direct provider
+        // Pilot Intelligence Assistant (PIA) defaults are OpenRouter model IDs. When a direct provider
         // provider is selected, keep the connection usable unless the user
         // explicitly supplies a provider-native model name.
         if (!IsConfiguredModelCompatible(resolved))
