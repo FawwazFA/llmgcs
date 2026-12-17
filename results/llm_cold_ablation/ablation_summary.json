@@ -1,0 +1,41 @@
+[
+  {
+    "mode": "v2_threshold_nocache",
+    "model": "ag/gemini-3.8-flash-high",
+    "requests": 1200,
+    "valid_json": 1200,
+    "cache_hits": 0,
+    "cache_misses": 1200,
+    "cache_hit_pct": 0.0,
+    "accuracy_all_pct": 100.0,
+    "accuracy_valid_pct": 100.0,
+    "mean_latency_ms": 7274.31,
+    "median_miss_latency_ms": 6572.0,
+    "incremental_cost_usd": 0.377996,
+    "confusion_matrix_3x3": {
+      "CRITICAL->CRITICAL": 271,
+      "GOOD->GOOD": 568,
+      "WARNING->WARNING": 361
+    }
+  },
+  {
+    "mode": "v2_window10s_nocache",
+    "model": "ag/gemini-3.8-flash-high",
+    "requests": 1200,
+    "valid_json": 1200,
+    "cache_hits": 0,
+    "cache_misses": 1200,
+    "cache_hit_pct": 0.0,
+    "accuracy_all_pct": 94.17,
+    "accuracy_valid_pct": 94.17,
+    "mean_latency_ms": 5965.2,
+    "median_miss_latency_ms": 5477.69,
+    "incremental_cost_usd": 0.287442,
+    "confusion_matrix_3x3": {
+      "CRITICAL->CRITICAL": 271,
+      "GOOD->GOOD": 568,
+      "WARNING->CRITICAL": 70,
+      "WARNING->WARNING": 291
+    }
+  }
+]

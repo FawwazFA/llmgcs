@@ -1,0 +1,24 @@
+[
+  {
+    "mode": "v3_full_cold_cache",
+    "model": "ag/gemini-3.8-flash-high",
+    "requests": 1200,
+    "valid_json": 1192,
+    "cache_hits": 969,
+    "cache_misses": 231,
+    "cache_hit_pct": 80.75,
+    "accuracy_all_pct": 99.33,
+    "accuracy_valid_pct": 100.0,
+    "mean_latency_ms": 2265.62,
+    "median_miss_latency_ms": 8575.84,
+    "incremental_cost_usd": 0.076186,
+    "confusion_matrix_3x3": {
+      "CRITICAL->CRITICAL": 270,
+      "CRITICAL->ERROR": 1,
+      "GOOD->ERROR": 1,
+      "GOOD->GOOD": 567,
+      "WARNING->ERROR": 6,
+      "WARNING->WARNING": 355
+    }
+  }
+]
